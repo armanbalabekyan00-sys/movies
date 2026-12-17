@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" width="400" height="540">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12131d"/>
+      <stop offset="100%" stop-color="#292d4a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="32%" r="45%">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="540" fill="url(#bg)"/>
+  <rect width="400" height="540" fill="url(#glow)"/>
+  <circle cx="200" cy="185" r="88" fill="rgba(255,255,255,0.06)" stroke="#a5b4fc" stroke-width="2" stroke-opacity="0.6"/>
+  <text x="200" y="212" text-anchor="middle" font-size="76">🕵️</text>
+  <rect x="120" y="302" width="160" height="28" rx="14" fill="rgba(0,0,0,0.45)" stroke="#a5b4fc" stroke-opacity="0.7"/>
+  <text x="200" y="321" text-anchor="middle" fill="#a5b4fc" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">СЕРИАЛ • ДЕТЕКТИВ</text>
+  <text x="200" y="362" text-anchor="middle" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="800">Менталист</text>
+  
+  <text x="200" y="455" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="600">2008–2015</text>
+  <rect x="16" y="16" width="368" height="508" rx="18" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+</svg>

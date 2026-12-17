@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>КиноВместе — Фильмы и Сериалы</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-icon">🎬</span>
+        <div>
+          <h1>КиноВместе</h1>
+          <p class="subtitle">Фильмы, сериалы и места для совместного просмотра</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <div class="type-tabs">
+          <button class="tab-btn active" data-type="ALL">Все</button>
+          <button class="tab-btn" data-type="MOVIE">Фильмы</button>
+          <button class="tab-btn" data-type="SERIES">Сериалы</button>
+        </div>
+        <button id="openAddMovieBtn" class="btn btn-primary">+ Добавить</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls glass">
+      <input type="text" id="searchInput" placeholder="Поиск по названию или описанию..." />
+      <select id="genreSelect">
+        <option value="ALL">Все жанры</option>
+      </select>
+      <select id="sortSelect">
+        <option value="rating">По рейтингу</option>
+        <option value="votes">Хотят смотреть вместе</option>
+        <option value="popular">По числу отзывов</option>
+        <option value="newest">Сначала новые</option>
+        <option value="year">По году выхода</option>
+        <option value="title">По алфавиту</option>
+      </select>
+    </section>
+
+    <section id="moviesGrid" class="movies-grid"></section>
+  </main>
+
+  <div id="addMovieModal" class="modal hidden">
+    <div class="modal-backdrop" data-close="addMovieModal"></div>
+    <div class="modal-content glass">
+      <button class="modal-close" data-close="addMovieModal">&times;</button>
+      <h2>Добавить фильм или сериал</h2>
+      <form id="addMovieForm" class="form-stack">
+        <input type="text" name="title" placeholder="Название *" required />
+        <div class="form-row-3">
+          <select name="contentType">
+            <option value="MOVIE">Фильм</option>
+            <option value="SERIES">Сериал</option>
+          </select>
+          <input type="text" name="genre" placeholder="Жанр *" required />
+          <input type="number" name="releaseYear" placeholder="Год *" min="1895" max="2035" value="2025" required />
+        </div>
+        <input type="url" name="watchUrl" placeholder="Ссылка, где смотреть (необязательно)" />
+        <input type="url" name="posterUrl" placeholder="Ссылка на постер (необязательно)" />
+        <input type="url" name="trailerUrl" placeholder="Ссылка на трейлер YouTube (необязательно)" />
+        <textarea name="description" rows="3" placeholder="Краткое описание..."></textarea>
+        <button type="submit" class="btn btn-primary">Сохранить</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="detailModal" class="modal hidden">
+    <div class="modal-backdrop" data-close="detailModal"></div>
+    <div class="modal-content modal-lg glass">
+      <button class="modal-close" data-close="detailModal">&times;</button>
+      <div id="detailBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
